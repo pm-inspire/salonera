@@ -1,1 +1,3 @@
-README
+Salonera engineering docs
+
+- `docs/tiktok-events-api-integration.md`: server-side TikTok Events API (Conversion API) integration spec (event mapping, API contracts, payload examples, Node/TS reference code).
